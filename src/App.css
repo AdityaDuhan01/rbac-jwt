@@ -1,0 +1,49 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+  background: #f4f5f7;
+  color: #1f2430;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  border-bottom: 1px solid #e0e2e7;
+  padding: 12px 24px;
+}
+.navbar .brand { font-weight: 700; text-decoration: none; color: #1f2430; }
+.nav-links { display: flex; align-items: center; gap: 16px; }
+.nav-links a { text-decoration: none; color: #4b5eea; }
+.nav-user { color: #666; font-size: 0.9rem; }
+.navbar button {
+  background: #e15353; color: white; border: none; border-radius: 6px;
+  padding: 6px 12px; cursor: pointer;
+}
+.page, .login-page { max-width: 700px; margin: 0 auto; padding: 32px 24px; }
+.login-form {
+  background: white; border: 1px solid #e0e2e7; border-radius: 8px;
+  padding: 24px; max-width: 340px; margin: 60px auto 0;
+}
+.login-form input {
+  width: 100%; padding: 10px; margin-bottom: 10px;
+  border: 1px solid #ccc; border-radius: 6px;
+}
+.login-form button {
+  width: 100%; background: #4b5eea; color: white; border: none;
+  border-radius: 6px; padding: 10px; cursor: pointer;
+}
+.error-text { color: #c73f3f; font-size: 0.9rem; }
+.demo-creds { margin-top: 16px; font-size: 0.8rem; color: #666; }
+.demo-creds ul { padding-left: 18px; margin: 4px 0; }
+.token-box {
+  background: #1f2430; color: #9be89b; padding: 12px; border-radius: 6px;
+  overflow-x: auto; font-size: 0.8rem;
+}
+.token-raw { color: #f0c674; word-break: break-all; white-space: pre-wrap; }
+.user-table { border-collapse: collapse; width: 100%; margin-top: 8px; }
+.user-table th, .user-table td {
+  border: 1px solid #e0e2e7; padding: 8px 12px; text-align: left;
+}
+.user-table th { background: #f0f1f5; }
